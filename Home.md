@@ -4,10 +4,10 @@
 Данный проект представляет собой командную работу по предмету "Оптимизация ПО".  
 Реализует мини-игру про "маргинала Валеру".  
 Разработчики:
-Павел ['SazPavel'](https://github.com/SazPavel)
-Юрий ['doompriest'](https://github.com/doompriest)
-Георгий ['Sithief'](https://github.com/Sithief)
-
+Павел ['SazPavel'](https://github.com/SazPavel)  
+Юрий ['doompriest'](https://github.com/doompriest)  
+Георгий ['Sithief'](https://github.com/Sithief)  
+ 
 ## Игровая информация
 Существует маргинал по имени Валера, который одержим тягой к алкоголю.  
 Однако, чтобы он не умер, ему необходимо не перебирать с выпивкой,  
